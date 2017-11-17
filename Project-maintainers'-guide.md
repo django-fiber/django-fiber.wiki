@@ -8,7 +8,7 @@ Translation strings are managed through Transifex - [here's the project page](ht
 
 The intention is to always have several maintainers (at present there are 2).
 
-Here's a checklist of common actions:
+If you are listed as maintainer on Transifex, here's a checklist of common actions that you can perform:
 
 Get translated strings from Transifex and add them to your local copy of the project - the following assumes that you have already set up your connection to Transifex on your local computer:
 
