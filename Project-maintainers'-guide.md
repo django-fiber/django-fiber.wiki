@@ -6,7 +6,7 @@ As several people now have commit privileges - here's some notes on how carry ou
 
 In order to make releasing a new version slightly easier, the project has been set up to use [Zest-releaser](http://zestreleaser.readthedocs.io/en/latest/).
 
-Install with:
+This package should be installed on your local dev machine with:
 
 `pip install zest.releaser[recommended]`
 
