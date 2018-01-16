@@ -1,6 +1,16 @@
 # A guide for maintainers
 
-As several people now have commit privileges - here's some notes on how 'to do' various tasks
+As several people now have commit privileges - here's some notes on how carry out various routine tasks
+
+## New releases
+
+In order to make releasing a new version slightly easier, the project has been set up to use [Zest-releaser](http://zestreleaser.readthedocs.io/en/latest/).
+
+Install with:
+
+`pip install zest.releaser[recommended]`
+
+The `[recommended]` adds a number of optional packages that make Zest-releaser more convenient.
 
 ## Translations
 
